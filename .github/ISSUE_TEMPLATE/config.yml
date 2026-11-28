@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 메일로 신청하거나 취약점 내용 보내기
+    url: mailto:verba.et.acta@proton.me
+    about: 신청한 사실을 공개하고 싶지 않거나 취약점 내용을 보내려면 메일을 이용해 주십시오.
