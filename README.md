@@ -32,6 +32,9 @@
 
 조치가 끝나 공개할 수 있게 된 건만 남깁니다.
 
-| 공개일 | 프로젝트 | 내용 | 조치 |
-|---|---|---|---|
-| | | 아직 공개된 건이 없습니다. | |
+<table>
+<tr><th>공개일</th><th>프로젝트</th><th>내용</th><th>조치</th></tr>
+<tr><td rowspan="3">2026-11-29</td><td rowspan="3"><a href="https://github.com/dvdsvds/MDesk">Mdesk</a></td><td>미리보기에서 문서의 글자가 이미지 속성으로 바뀌어 창 전체를 덮을 수 있는 문제 (<a href="https://github.com/dvdsvds/MDesk/security/advisories/GHSA-mg9f-g6m7-v2cm">GHSA-mg9f-g6m7-v2cm</a>)</td><td rowspan="3">v3.2.0에서 수정</td></tr>
+<tr><td>Python 코드 블록이 작업 공간의 파일을 네트워크로 보낼 수 있는 문제 (<a href="https://github.com/dvdsvds/MDesk/security/advisories/GHSA-p35x-vcq5-f93w">GHSA-p35x-vcq5-f93w</a>)</td></tr>
+<tr><td>GitHub 연결에서 역슬래시가 든 파일 이름이 Windows에서 연결 폴더 밖에 저장되는 문제. 배포판에서는 도달할 수 없었음 (<a href="https://github.com/dvdsvds/MDesk/security/advisories/GHSA-7ghm-wmmj-m2ch">GHSA-7ghm-wmmj-m2ch</a>)</td></tr>
+</table>
