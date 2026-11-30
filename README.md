@@ -37,4 +37,9 @@
 <tr><td rowspan="3">2026-11-29</td><td rowspan="3"><a href="https://github.com/dvdsvds/MDesk">Mdesk</a></td><td>미리보기에서 문서의 글자가 이미지 속성으로 바뀌어 창 전체를 덮을 수 있는 문제 (<a href="https://github.com/dvdsvds/MDesk/security/advisories/GHSA-mg9f-g6m7-v2cm">GHSA-mg9f-g6m7-v2cm</a>)</td><td rowspan="3">v3.2.0에서 수정</td></tr>
 <tr><td>Python 코드 블록이 작업 공간의 파일을 네트워크로 보낼 수 있는 문제 (<a href="https://github.com/dvdsvds/MDesk/security/advisories/GHSA-p35x-vcq5-f93w">GHSA-p35x-vcq5-f93w</a>)</td></tr>
 <tr><td>GitHub 연결에서 역슬래시가 든 파일 이름이 Windows에서 연결 폴더 밖에 저장되는 문제. 배포판에서는 도달할 수 없었음 (<a href="https://github.com/dvdsvds/MDesk/security/advisories/GHSA-7ghm-wmmj-m2ch">GHSA-7ghm-wmmj-m2ch</a>)</td></tr>
+<tr><td rowspan="5">2026-11-30</td><td rowspan="5"><a href="https://github.com/cloim/Naru">Naru</a></td><td>컨테이너가 관리 API 토큰을 얻어 Windows 호스트의 파일에 접근할 수 있는 문제 (<a href="https://github.com/cloim/Naru/security/advisories/GHSA-wjr8-9w4x-qv4w">GHSA-wjr8-9w4x-qv4w</a>)</td><td rowspan="5">v0.2.17에서 수정</td></tr>
+<tr><td>확장 UI 서버에서 인증 없이 임의 파일을 읽을 수 있는 문제 (<a href="https://github.com/cloim/Naru/security/advisories/GHSA-23x8-g6jw-hv6f">GHSA-23x8-g6jw-hv6f</a>)</td></tr>
+<tr><td>컨테이너 이미지의 라벨에 적힌 Compose 경로를 그대로 믿는 문제 (<a href="https://github.com/cloim/Naru/security/advisories/GHSA-x3xr-4q2x-6rfv">GHSA-x3xr-4q2x-6rfv</a>)</td></tr>
+<tr><td>GPU 훅이 이미지 안의 ldconfig를 루트 권한으로 실행하는 문제 (<a href="https://github.com/cloim/Naru/security/advisories/GHSA-w463-94j2-55vh">GHSA-w463-94j2-55vh</a>)</td></tr>
+<tr><td>포트 중계와 에이전트 제어 채널에 인증이 없어 컨테이너가 다른 컨테이너의 포트를 가로챌 수 있는 문제 (<a href="https://github.com/cloim/Naru/security/advisories/GHSA-pxx8-8986-wrq4">GHSA-pxx8-8986-wrq4</a>)</td></tr>
 </table>
